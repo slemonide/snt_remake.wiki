@@ -1,6 +1,6 @@
 Rays
 
-'''
+```
     if CONFIG.MAP_NUM_RAYS ~= 0 then
         for i=-CONFIG.MAP_NUM_RAYS,CONFIG.MAP_NUM_RAYS do
             local rot = self.game.player.rot + i * CONFIG.FOV/(2*CONFIG.MAP_NUM_RAYS)
@@ -29,4 +29,4 @@ Rays
             end
         end
     end
-'''
+```
